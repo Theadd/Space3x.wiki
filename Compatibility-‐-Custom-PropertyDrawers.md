@@ -12,4 +12,21 @@ VisualElement ICreatePropertyNodeGUI.CreatePropertyNodeGUI(IPropertyNode propert
 using Space3x.Properties.Types;
 using Space3x.Properties.Types.Editor;
   ```
+5. Additionally, if there's any reference to `PropertyField` in the code, rewrite:
+  5.1. `new PropertyField(<PROPERTY>)` to `<PROPERTY>.CreatePropertyField()`.
+  5.2. Any variable declared as `PropertyField` to `VisualElement`.
 
+***
+
+As a thorough code example illustrating those changes, the "**UI Toolkit**"-based **CustomPropertyDrawer** example on Unity's [PropertyDrawer documentation page](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/PropertyDrawer.html) would end up like this.
+
+<details>
+<summary>
+[Click to Expand/Collapse]()
+</summary>
+
+```csharp
+
+```
+
+</details>
