@@ -24,4 +24,4 @@
 
 4. Replace the whole content of `Assets\EditorAttributes\Editor\Scripts\Drawers\PropertyDrawerBase.cs` file with:
 
-[gist: PropertyDrawerBase.cs](https://gist.githubusercontent.com/Theadd/3d3e36966e137cc6b29ad04dd39adc12/raw/PropertyDrawerBase.cs ':include :type=code')
+[gist: PropertyDrawerBase.cs](https://gist.githubusercontent.com/Theadd/3d3e36966e137cc6b29ad04dd39adc12/raw/PropertyDrawerBase.cs ':include :type=code height=400px')
