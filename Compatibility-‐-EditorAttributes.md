@@ -5,6 +5,8 @@
   A few changes are needed <sup><sub>**(OPTIONAL)**</sub></sup>, otherwise, EditorAttributes annotations on non-serialized properties will just be ignored, no errors thrown.
   > Remember that any existing usage of EditorAttributes features in your project will work the same as before since it requires all annotated properties to be serializable (if you apply the following changes it'll also work on non-serializable properties).
 
+***
+
 #### Compatibility Instructions: Non-Serialized Properties
 
 1. Select `Assets\EditorAttributes\Editor\Scripts\EditorAttributes.Editor` and add the following **Assembly Definition References** in the **Inspector** tab:
@@ -22,4 +24,4 @@
 
 4. Replace the whole content of `Assets\EditorAttributes\Editor\Scripts\Drawers\PropertyDrawerBase.cs` file with:
 
-
+[gist: PropertyDrawerBase.cs](https://gist.githubusercontent.com/Theadd/3d3e36966e137cc6b29ad04dd39adc12/raw/PropertyDrawerBase.cs ':include :type=code')
