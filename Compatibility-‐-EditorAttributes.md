@@ -22,7 +22,7 @@
   > Click <kbd>Apply</kbd> for Unity to recompile scripts before following on to the next step.
 
 2. In your code editor, do a "Find and Replace in files.." on the `Assets\EditorAttributes\Editor` directory, replacing all occurrences of `SerializedProperty` for `PropertyAdapter`.
-  > After that, all changed files will require an additional **using reference**, `using Space3x.Properties.Types.Editor;`. Which you can manually add to each changed file or, if your code editor supports it, use the `Import missing references in project` action to fix them all at once.
+  > After that, all changed files will require an additional **using directive**, `using Space3x.Properties.Types.Editor;`. Which you can manually add to each changed file or, if your code editor supports it, use the `Import missing references in project` action to fix them all at once.
 
 3. Replace back the `PropertyAdapter` occurrence for `SerializedProperty` in `Assets\EditorAttributes\Editor\Scripts\Drawers\VoidDrawer.cs`.
 
