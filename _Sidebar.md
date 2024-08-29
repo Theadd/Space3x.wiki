@@ -4,7 +4,7 @@
   - [EditorAttributes](./Compatibility-%E2%80%90-EditorAttributes)
   - [Custom PropertyDrawers](./Compatibility-%E2%80%90-Custom-PropertyDrawers)
 - **[Contributing Guide](./CONTRIBUTING_GUIDE.md "Contributing Guide")**
-- [**User Guide**](./USER_GUIDE.md "User Guide")
+- [**User Guide**](./User-Guide "User Guide")
 - **Developer Guide**
   - **Manual**
     - [Property Drawers]()
