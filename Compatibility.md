@@ -2,6 +2,7 @@
 
 * Backwards compatibility with any existing code in your project is **<u>guaranteed</u>** as it does not impose any structural change to operate.
 * It's 100% based on Unity's UIToolkit.
+* Existing drawers can be [quickly adapted](/wiki/Compatibility-Custom-PropertyDrawers) to also work on non-serialized properties with no effort.
 
 ## Compatibility Table
 
