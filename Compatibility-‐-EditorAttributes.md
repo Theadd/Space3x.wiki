@@ -3,7 +3,7 @@
 
 ### **Non-Serialized Properties**  
   A few changes are needed <sup><sub>**(OPTIONAL)**</sub></sup>, otherwise, EditorAttributes annotations on non-serialized properties will just be ignored, no errors thrown.
-  > Remember that any existing usage of EditorAttributes features in your project will work the same as before since EditorAttributes annotations only work on serialized properties by default (if you apply the following changes it'll also work on non-serializable properties).
+  > _Remember that any existing usage of EditorAttributes features in your project will work the same as before since EditorAttributes annotations only work on serialized properties by default (if you apply the following changes it'll also work on non-serialized properties)._
 
 ***
 <details>
