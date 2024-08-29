@@ -1,0 +1,16 @@
+## Overview
+
+* Backwards compatibility with any existing code in your project is **<u>guaranteed</u>** as it does not impose any structural change to operate.
+* It's 100% based on Unity's UIToolkit.
+
+## Compatibility Table
+
+|                                 | **Serialized Properties** | **Non-Serialized Properties** |
+|---------------------------------|---------------------------|-------------------------------|
+| **IMGUI Custom Drawers**        | Yes                       | No                            |
+| **UIToolkit Custom Drawers**    | Yes                       | Adaptable                     |
+| **Unity's Built-in Attributes** | Yes                       | Yes                           |
+| **NaughtyAttributes***          | No                        | No                            |
+| **EditorAttributes**            | Yes                       | Adaptable                     |
+| **Space3x.Attributes.Types**    | Yes                       | Yes                           |
+
