@@ -1,6 +1,6 @@
 - [Home](https://github.com/Theadd/Space3x/wiki)
 - **[Getting Started](./GETTING_STARTED_GUIDE.md "Getting Started Guide")**
-- **[Compatibility](./Compatibility/README.md "Compatibility")**
+- **[Compatibility](./Compatibility "Compatibility")**
   - [EditorAttributes](./Compatibility-%E2%80%90-EditorAttributes)
     - [Serialized Properties](./Compatibility-%E2%80%90-EditorAttributes#serialized-properties)
 - **[Contributing Guide](./CONTRIBUTING_GUIDE.md "Contributing Guide")**
