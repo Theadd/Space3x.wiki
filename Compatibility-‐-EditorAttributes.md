@@ -3,11 +3,15 @@
 
 ### **Non-Serialized Properties**  
   A few changes are needed <sup><sub>**(OPTIONAL)**</sub></sup>, otherwise, EditorAttributes annotations on non-serialized properties will just be ignored, no errors thrown.
-  > Remember that any existing usage of EditorAttributes features in your project will work the same as before since it requires all annotated properties to be serializable (if you apply the following changes it'll also work on non-serializable properties).
+  > Remember that any existing usage of EditorAttributes features in your project will work the same as before since EditorAttributes annotations only work on serialized properties by default (if you apply the following changes it'll also work on non-serializable properties).
 
 ***
+<details>
+<summary>
 
-#### Compatibility Instructions: Non-Serialized Properties
+#### Compatibility Instructions: Non-Serialized Properties <sup><sub>(CLICK TO EXPAND)</sub></sup>
+
+</summary>
 
 1. Select `Assets\EditorAttributes\Editor\Scripts\EditorAttributes.Editor` and add the following **Assembly Definition References** in the **Inspector** tab:
   - `Space3x.Properties.Types`
@@ -22,6 +26,7 @@
 
 3. Replace back the `PropertyAdapter` occurrence for `SerializedProperty` in `Assets\EditorAttributes\Editor\Scripts\Drawers\VoidDrawer.cs`.
 
-4. Replace the whole content of `Assets\EditorAttributes\Editor\Scripts\Drawers\PropertyDrawerBase.cs` file with:
+4. Replace the entire contents of the `Assets\EditorAttributes\Editor\Scripts\Drawers\PropertyDrawerBase.cs` file with [this](https://gist.githubusercontent.com/Theadd/3d3e36966e137cc6b29ad04dd39adc12/raw/PropertyDrawerBase.cs).
 
-[PropertyDrawerBase.cs](https://gist.github.com/Theadd/3d3e36966e137cc6b29ad04dd39adc12.js ':include :type=iframe width=100% height=400px')
+**_That's all._**
+</details>
