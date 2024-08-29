@@ -14,3 +14,5 @@
 | **EditorAttributes**            | Yes                       | Adaptable                     |
 | **Space3x.Attributes.Types**    | Yes                       | Yes                           |
 
+> _**NaughtyAttributes** <u>forces IMGUI</u> on the Inspector so no UIToolkit can be used when it is added to the project._
+
