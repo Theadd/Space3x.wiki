@@ -2,7 +2,7 @@
 - **[Getting Started](./GETTING_STARTED_GUIDE.md "Getting Started Guide")**
 - **[Compatibility](./Compatibility "Compatibility")**
   - [EditorAttributes](./Compatibility-%E2%80%90-EditorAttributes)
-  - [EditorAttributes](./Compatibility-%E2%80%90-Custom-PropertyDrawers)
+  - [Custom PropertyDrawers](./Compatibility-%E2%80%90-Custom-PropertyDrawers)
 - **[Contributing Guide](./CONTRIBUTING_GUIDE.md "Contributing Guide")**
 - [**User Guide**](./USER_GUIDE.md "User Guide")
 - **Developer Guide**
