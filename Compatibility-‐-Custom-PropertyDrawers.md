@@ -7,7 +7,9 @@ Follow these steps to quickly adapt any "UI Toolkit"-based PropertyDrawer to als
 public override VisualElement CreatePropertyGUI(SerializedProperty property) => CreatePropertyGUI(property);
 VisualElement ICreatePropertyNodeGUI.CreatePropertyNodeGUI(IPropertyNode property) => CreatePropertyGUI(PropertyAdapter.Create(property));
   ```
-4. As your code editor suggests, add the following `using` references
-
+4. As your code editor suggests, add the following `using` directives at the top.
+  ```csharp
 using Space3x.Properties.Types;
 using Space3x.Properties.Types.Editor;
+  ```
+
