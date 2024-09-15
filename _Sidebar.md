@@ -10,5 +10,6 @@
     - [Property Drawers]()
     - [Decorator Drawers]()
     - [Custom Property Attributes]()
+    - [Handle Property Values](./Handle-Property-Values)
 - **[API DOCS]()**
 Compatibility-Custom-PropertyDrawers
