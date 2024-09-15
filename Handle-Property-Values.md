@@ -31,3 +31,9 @@ UI controls use the value property to hold data for their internal state. For ex
 Directly change the value variable: `myControl.value = myNewValue;`. This triggers a new `ChangeEvent`.
 Use `myControl.SetValueWithoutNotify(myNewValue);`. This doesn’t trigger a new `ChangeEvent`.
 
+
+## **Performance Considerations**
+
+- Avoid registering callbacks to `GeometryChangedEvent` wherever possible. Although it won't throw any errors in "Editor Mode" or "Play Mode" (In Editor), when running a build, it will keep spamming the log file with errors.
+
+
